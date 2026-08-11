@@ -1,2 +1,8 @@
-# c2-deadrop-2
-C2 dead-drop channel 2
+# System Configuration
+
+System configuration files and maintenance logs for development
+infrastructure.
+
+## Schedule
+
+Weekly maintenance on Tuesdays.
